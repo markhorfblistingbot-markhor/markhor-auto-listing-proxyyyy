@@ -1,0 +1,9 @@
+{
+  "name": "markhor-voice-proxy",
+  "version": "1.0.0",
+  "description": "Secure Vercel proxy for MARKHOR Voice Messenger",
+  "main": "api/proxy.js",
+  "dependencies": {
+    "node-fetch": "^2.6.9"
+  }
+}
